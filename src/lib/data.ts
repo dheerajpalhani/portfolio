@@ -18,7 +18,7 @@ export const PROFILE = {
     email: "mailto:bogadheeraj09@gmail.com",
     twitter: "https://x.com/boga_dheer90980"
   },
-  resumeUrl: "https://drive.google.com/file/d/1Iheu00Zz5Aj5P2f__oD7EfWbMKfDr7ml/view?usp=sharing"
+  resumeUrl: "https://drive.google.com/file/d/13PBUf_yo-O8DhV1k6gHrlpYKl5KgDCF9/view?usp=drive_link"
 };
 
 export const SKILLS = [
